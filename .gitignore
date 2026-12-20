@@ -1,0 +1,32 @@
+# ===== 🔒 비밀·민감 파일 (절대 올리지 않기) =====
+.env
+.env.*
+*.env
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*credentials*
+*secret*
+*token*
+.ssh/
+
+# ===== 백업·임시 파일 =====
+*.bak
+*.tmp
+*.swp
+*~
+
+# ===== 실행 결과·로그 =====
+*.log
+weather.txt
+it_news.txt
+
+# ===== 도구·OS가 만드는 파일 =====
+node_modules/
+.claude/settings.local.json
+.DS_Store
+Thumbs.db
+desktop.ini
